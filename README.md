@@ -2,7 +2,7 @@
   <img src="https://img.shields.io/badge/WeChat-MiniProgram-07C160?style=for-the-badge&logo=wechat&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-5.7+-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=for-the-badge" />
 </p>
 
 <h1 align="center">EcoSort</h1>
@@ -284,4 +284,4 @@ server {
 
 ## 📄 开源协议
 
-本项目基于 [MIT License](LICENSE) 开源
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)
