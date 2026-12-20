@@ -161,4 +161,4 @@ wx.removeStorageSync('apiBaseUrl')
 
 ## 📄 License
 
-MIT
+MIT + NO CLAUDE License（MITNC-1.0）
